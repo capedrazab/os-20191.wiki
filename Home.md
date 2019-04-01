@@ -61,8 +61,8 @@
 ***
 
 ## Procesos
-    [fork-test](https://github.com/capedrazab/os-20191/blob/master/fork_test.c)
+[fork-test](https://github.com/capedrazab/os-20191/blob/master/fork_test.c)
 
 
 ## Comunicación de procesos
-    Memoria Compartida [src](https://github.com/capedrazab/os-20191/blob/master/sharedMem.c)
+Memoria Compartida [src](https://github.com/capedrazab/os-20191/blob/master/sharedMem.c)
