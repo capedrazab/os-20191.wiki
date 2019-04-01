@@ -1,6 +1,9 @@
 # Sistemas Operativos 
 2019-1
 
+[César Pedraza Bonilla](http://dis.unal.edu.co/~capedrazab/)
+
+
 ## Contenido
 
 ### Introducción
@@ -43,7 +46,10 @@
  * Operating Systems: Internals and design principle. William Stallings. Prentice Hall. 2012.
  * Linux Device Drivers [LDD](https://lwn.net/Kernel/LDD3/)
  
- 
+## Evaluación
+* Examen teórico: 35% 
+* Segundo examen teórico 35
+* Prácticas 30%
 
 
 ***
