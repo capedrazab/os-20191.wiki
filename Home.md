@@ -34,13 +34,16 @@
 ### Controladores
 * Estructura del Kernel
 * Módulos
-* Controladores __block y __char
+* Controladores _block_ y _char_
 
 
-Bibliografía
- Operating system concepts, Abraham Silberchatz. Editorial John Wiley. 2012.
- Sistemas operativos diseño e implementación, Tanenbaum, Andrew S. Editorial Prentice Hall. 1995.
- Operating Systems: Internals and design principle. William Stallings. Prentice Hall. 2012.
+## Bibliografía
+ * Operating system concepts, Abraham Silberchatz. Editorial John Wiley. 2012.
+ * Sistemas operativos diseño e implementación, Tanenbaum, Andrew S. Editorial Prentice Hall. 1995.
+ * Operating Systems: Internals and design principle. William Stallings. Prentice Hall. 2012.
+ * Linux Device Drivers [LDD](https://lwn.net/Kernel/LDD3/)
+ 
+ 
 
 
 ***
