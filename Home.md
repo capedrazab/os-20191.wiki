@@ -61,14 +61,14 @@
 ***
 
 ## Procesos
-[fork-test](https://github.com/capedrazab/os-20191/blob/master/fork_test.c)
+* [fork-test](https://github.com/capedrazab/os-20191/blob/master/fork_test.c)
 
 
 ## Comunicación de procesos
 
 * Tuberías - procesos emparentados [src](https://github.com/capedrazab/os-20191/blob/master/pipes_parented.c)
 
-* Memoria Compartida Emparentados[src](https://github.com/capedrazab/os-20191/blob/master/sharedMem.c)
+* Memoria Compartida Emparentados [src](https://github.com/capedrazab/os-20191/blob/master/sharedMem.c)
 
 * Memoria Compartida no Emparentados RD [src](https://github.com/capedrazab/os-20191/blob/master/sharedMem_nonParented_reader.c)
 
