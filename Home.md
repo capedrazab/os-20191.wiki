@@ -65,8 +65,11 @@
 
 
 ## Comunicación de procesos
-Memoria Compartida Emparentados[src](https://github.com/capedrazab/os-20191/blob/master/sharedMem.c)
 
-Memoria Compartida no Emparentados RD [src](https://github.com/capedrazab/os-20191/blob/master/sharedMem_nonParented_reader.c)
+* Tuberías - procesos emparentados [src](https://github.com/capedrazab/os-20191/blob/master/pipes_parented.c)
 
-Memoria Compartida no emparentados WR [src](https://github.com/capedrazab/os-20191/blob/master/sharedMem_nonParented_writer.c)
+* Memoria Compartida Emparentados[src](https://github.com/capedrazab/os-20191/blob/master/sharedMem.c)
+
+* Memoria Compartida no Emparentados RD [src](https://github.com/capedrazab/os-20191/blob/master/sharedMem_nonParented_reader.c)
+
+* Memoria Compartida no emparentados WR [src](https://github.com/capedrazab/os-20191/blob/master/sharedMem_nonParented_writer.c)
