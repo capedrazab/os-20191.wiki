@@ -1,6 +1,47 @@
 # Sistemas Operativos 
 2019-1
 
+## Contenido
+
+### Introducción
+*  Revisión de Arquitectura de Computadores
+*  Sistemas operativos. Introducción
+*  Sistemas operativos. Objetivos, funciones, evolución
+*  Estructura de los sistemas operativos
+*  Servicios de los sistemas operativos
+*  Llamadas de sistema.
+
+ 
+### Procesos
+*  Procesos. Descripción y control
+*  Hilos
+*  Comunicación de procesos
+*  Sincronización entre procesos. Transacciones atómicas
+*  Scheduling
+
+
+### Memoria
+*  Asignación dinámica de memoria
+*  Memoria principal
+*  Memoria virtual. Memoria de usuario. Memoria de kernel
+
+
+### Almacenamiento masivo
+*  Servidor de sistema de archivos
+*  Servicios del sistema operativo para almacenamiento
+*  Sistema de archivos UNIX y WINDOWS
+
+### Controladores
+* Estructura del Kernel
+* Módulos
+* Controladores __block y __char
+
+
+Bibliografía
+ Operating system concepts, Abraham Silberchatz. Editorial John Wiley. 2012.
+ Sistemas operativos diseño e implementación, Tanenbaum, Andrew S. Editorial Prentice Hall. 1995.
+ Operating Systems: Internals and design principle. William Stallings. Prentice Hall. 2012.
+
 
 ***
 ## Introducción
