@@ -51,6 +51,8 @@
 * Segundo examen teórico 35
 * Prácticas 30%
 
+## Prácticas
+* Práctica 1 [pdf](https://github.com/capedrazab/os-20191/blob/master/practica1.pdf)
 
 ***
 ## Introducción
@@ -73,3 +75,4 @@
 * Memoria Compartida no Emparentados RD [src](https://github.com/capedrazab/os-20191/blob/master/sharedMem_nonParented_reader.c)
 
 * Memoria Compartida no emparentados WR [src](https://github.com/capedrazab/os-20191/blob/master/sharedMem_nonParented_writer.c)
+
