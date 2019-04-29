@@ -52,7 +52,7 @@
 * Prácticas 30%
 
 ## Prácticas
-* Práctica 1 [pdf](https://github.com/capedrazab/os-20191/blob/master/practica1.pdf)
+* Práctica 1 [pdf](https://github.com/capedrazab/os-20191/blob/master/practica1.pdf)  Fecha de entrega: 6 de mayo 2019
 
 ***
 ## Introducción
