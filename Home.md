@@ -57,7 +57,7 @@
 
 ## Material adcicional
 
-* Notebook de Juan Pulido, et al. [pdf](https://github.com/jjpulidos/Operating-Systems-UNAL-20191)
+* Notebook de Juan Pulido, et al. [gitHub](https://github.com/jjpulidos/Operating-Systems-UNAL-20191)
 
 ***
 ## Introducción
