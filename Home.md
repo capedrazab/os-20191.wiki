@@ -81,7 +81,7 @@
 
 * Memoria Compartida no emparentados WR [src](https://github.com/capedrazab/os-20191/blob/master/sharedMem_nonParented_writer.c)
 
-### Scheduling procesos
+### Planificación de procesos
 
 * Scheduling [pdf](https://github.com/capedrazab/os-20191/blob/master/scheduling.pdf)
 
