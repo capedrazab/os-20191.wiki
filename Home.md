@@ -81,3 +81,5 @@
 
 * Memoria Compartida no emparentados WR [src](https://github.com/capedrazab/os-20191/blob/master/sharedMem_nonParented_writer.c)
 
+* [scheduling](https://github.com/capedrazab/os-20191/blob/master/scheduling.pdf)
+
