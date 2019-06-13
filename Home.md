@@ -85,3 +85,6 @@
 
 * Scheduling [pdf](https://github.com/capedrazab/os-20191/blob/master/scheduling.pdf)
 
+### Sincronización de procesos
+* Taller de concurrencia - semáforos [pdf](https://github.com/capedrazab/os-20191/blob/master/taller-concurrencia.pdf)
+
