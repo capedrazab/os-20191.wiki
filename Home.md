@@ -89,3 +89,8 @@
 * Taller de concurrencia - semáforos [pdf](https://github.com/capedrazab/os-20191/blob/master/taller-concurrencia.pdf)
 * Taller de mutex [pdf](https://github.com/capedrazab/os-20191/blob/master/guia_mutex.pdf)
 * Taller de mutex condicional - semáforos [pdf](https://github.com/capedrazab/os-20191/blob/master/guia_mutex_cond.pdf)
+
+
+## Memoria
+* Memoria [pdf](https://github.com/capedrazab/os-20191/blob/master/tema3_memoria.pdf)
+
